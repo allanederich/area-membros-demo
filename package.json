@@ -1,0 +1,22 @@
+{
+  "name": "area-membros-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/build-content.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/build-content.mjs",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "lucide-react": "^1.23.0",
+    "next": "14.2.x",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.2",
+    "tailwindcss": "^4.3.2"
+  }
+}

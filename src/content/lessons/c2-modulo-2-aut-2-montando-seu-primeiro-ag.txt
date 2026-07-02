@@ -1,0 +1,9 @@
+Nesta aula — "Montando seu primeiro agente" — o objetivo é sair da teoria e entender como aplicar isso no seu dia a dia. Vamos direto ao ponto, com exemplos que você consegue reproduzir hoje mesmo.
+
+Inteligência artificial não substitui estratégia: ela acelera execução. O maior ganho aparece quando você automatiza tarefas repetitivas e libera tempo humano para o que exige julgamento, contexto e relacionamento.
+
+Dados são o combustível da automação. Antes de plugar qualquer agente, organize suas fontes: onde a informação vive, em que formato e quem pode acessar. Automação em cima de bagunça só acelera a bagunça.
+
+Sempre mantenha o humano no circuito para decisões sensíveis. A IA propõe, você revisa e aprova. Esse desenho reduz risco, cria aprendizado e evita que erros pequenos virem problemas grandes.
+
+Na próxima aula, vamos colocar isso em prática com um exemplo passo a passo.

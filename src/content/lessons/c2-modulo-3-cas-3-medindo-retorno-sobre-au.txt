@@ -1,0 +1,9 @@
+Nesta aula — "Medindo retorno sobre automação" — o objetivo é sair da teoria e entender como aplicar isso no seu dia a dia. Vamos direto ao ponto, com exemplos que você consegue reproduzir hoje mesmo.
+
+Sempre mantenha o humano no circuito para decisões sensíveis. A IA propõe, você revisa e aprova. Esse desenho reduz risco, cria aprendizado e evita que erros pequenos virem problemas grandes.
+
+Inteligência artificial não substitui estratégia: ela acelera execução. O maior ganho aparece quando você automatiza tarefas repetitivas e libera tempo humano para o que exige julgamento, contexto e relacionamento.
+
+Comece pequeno. Escolha um processo chato e recorrente — transcrição, resumo, triagem — e automatize só ele de ponta a ponta. Uma vitória concreta gera confiança e abre espaço para os próximos passos.
+
+Guarde esse conceito: ele vai voltar em praticamente todos os módulos seguintes.

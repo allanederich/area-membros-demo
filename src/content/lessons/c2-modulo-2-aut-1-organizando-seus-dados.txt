@@ -1,0 +1,9 @@
+Nesta aula — "Organizando seus dados" — o objetivo é sair da teoria e entender como aplicar isso no seu dia a dia. Vamos direto ao ponto, com exemplos que você consegue reproduzir hoje mesmo.
+
+Meça o retorno em tempo economizado. Se um fluxo automatizado devolve horas por semana para o seu time, ele se paga rápido — e ainda melhora a consistência da entrega.
+
+Comece pequeno. Escolha um processo chato e recorrente — transcrição, resumo, triagem — e automatize só ele de ponta a ponta. Uma vitória concreta gera confiança e abre espaço para os próximos passos.
+
+O segredo de um agente útil é o escopo bem definido. Uma tarefa clara, com entrada e saída previsíveis, entrega valor de verdade. Agentes que tentam fazer tudo acabam não fazendo nada bem.
+
+Se ficou alguma dúvida, revise este trecho: é a base para o que vem a seguir.

@@ -1,0 +1,9 @@
+Nesta aula — "Escolhendo o primeiro processo" — o objetivo é sair da teoria e entender como aplicar isso no seu dia a dia. Vamos direto ao ponto, com exemplos que você consegue reproduzir hoje mesmo.
+
+Transcrição automática abre um universo: aulas viram texto pesquisável, texto vira resumo, resumo vira material de estudo e base de conhecimento. Um único insumo alimenta vários formatos.
+
+Um bom prompt é um bom briefing. Contexto, objetivo, formato de saída e exemplos claros mudam radicalmente a qualidade da resposta. Trate o modelo como um estagiário brilhante que precisa de instruções específicas.
+
+Dados são o combustível da automação. Antes de plugar qualquer agente, organize suas fontes: onde a informação vive, em que formato e quem pode acessar. Automação em cima de bagunça só acelera a bagunça.
+
+Faça o exercício proposto antes de avançar — a teoria só gruda quando vira prática.

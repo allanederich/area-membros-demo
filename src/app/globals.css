@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
+
+  --color-ink: #0a0a0a;
+  --color-paper: #fafaf9;
+  --color-mist: #f5f5f4;
+  --color-line: #e7e5e4;
+  --color-muted: #57534e;
+  --color-subtle: #78716c;
+
+  --color-breeze: #0ea5e9;
+  --color-breeze-soft: #e0f2fe;
+  --color-breeze-deep: #0369a1;
+
+  --color-cta: #f97316;
+  --color-cta-soft: #fed7aa;
+  --color-cta-deep: #c2410c;
+
+  --radius-card: 1rem;
+  --radius-pill: 9999px;
+}
+
+html { touch-action: manipulation; }
+
+html, body { overflow-x: clip; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection { background: #0a0a0a; color: #fff; }
+
+/* reveal-on-scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 600ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* scrollbar fina estilo macOS/Linear */
+.scrollbar-subtle::-webkit-scrollbar { width: 6px; height: 6px; }
+.scrollbar-subtle::-webkit-scrollbar-thumb {
+  background: var(--color-line); border-radius: 9999px;
+}
+.scrollbar-subtle::-webkit-scrollbar-thumb:hover { background: var(--color-muted); }
+
+/* leitura da transcrição */
+.prose-reader { font-size: 1.0625rem; line-height: 1.75; color: #292524; }
+.prose-reader p { margin: 0 0 1.35rem; }
+.prose-reader h2 {
+  font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em;
+  color: var(--color-ink); margin: 2.25rem 0 0.9rem;
+}
+.prose-reader a { color: var(--color-breeze-deep); text-decoration: underline; text-underline-offset: 2px; }
+.prose-reader a:hover { color: var(--color-breeze); }

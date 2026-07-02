@@ -1,0 +1,279 @@
+[
+ {
+  "slug": "01-marketing-digital-do-zero",
+  "title": "Marketing Digital do Zero",
+  "order": 1,
+  "modules": [
+   {
+    "title": "Módulo 1 · Fundamentos",
+    "lessons": [
+     {
+      "id": "c1-modulo-1-fun-1-boas-vindas-e-visao-gera",
+      "title": "Boas-vindas e visão geral",
+      "duration": "00:06:17",
+      "kind": "video",
+      "words": 159
+     },
+     {
+      "id": "c1-modulo-1-fun-2-definindo-seu-publico-al",
+      "title": "Definindo seu público-alvo",
+      "duration": "00:08:34",
+      "kind": "video",
+      "words": 157
+     },
+     {
+      "id": "c1-modulo-1-fun-3-posicionamento-e-propost",
+      "title": "Posicionamento e proposta de valor",
+      "duration": "00:10:51",
+      "kind": "video",
+      "words": 162
+     },
+     {
+      "id": "c1-modulo-1-fun-4-construindo-uma-marca-me",
+      "title": "Construindo uma marca memorável",
+      "duration": "00:13:08",
+      "kind": "video",
+      "words": 162
+     }
+    ]
+   },
+   {
+    "title": "Módulo 2 · Conteúdo e Tráfego",
+    "lessons": [
+     {
+      "id": "c1-modulo-2-con-1-anatomia-de-um-funil",
+      "title": "Anatomia de um funil",
+      "duration": "00:15:25",
+      "kind": "video",
+      "words": 164
+     },
+     {
+      "id": "c1-modulo-2-con-2-criando-conteudo-que-atr",
+      "title": "Criando conteúdo que atrai",
+      "duration": "00:17:42",
+      "kind": "video",
+      "words": 161
+     },
+     {
+      "id": "c1-modulo-2-con-3-introducao-ao-trafego-pa",
+      "title": "Introdução ao tráfego pago",
+      "duration": "00:19:59",
+      "kind": "video",
+      "words": 162
+     },
+     {
+      "id": "c1-modulo-2-con-4-metricas-que-realmente-i",
+      "title": "Métricas que realmente importam",
+      "duration": "00:04:16",
+      "kind": "video",
+      "words": 163
+     }
+    ]
+   },
+   {
+    "title": "Módulo 3 · Conversão",
+    "lessons": [
+     {
+      "id": "c1-modulo-3-con-1-paginas-que-convertem",
+      "title": "Páginas que convertem",
+      "duration": "00:06:33",
+      "kind": "video",
+      "words": 158
+     },
+     {
+      "id": "c1-modulo-3-con-2-e-mail-e-relacionamento",
+      "title": "E-mail e relacionamento",
+      "duration": "00:08:50",
+      "kind": "video",
+      "words": 157
+     },
+     {
+      "id": "c1-modulo-3-con-3-otimizando-campanhas",
+      "title": "Otimizando campanhas",
+      "duration": "00:11:07",
+      "kind": "video",
+      "words": 159
+     }
+    ]
+   }
+  ],
+  "stats": {
+   "lessons": 11,
+   "transcribed": 11,
+   "words": 1764
+  }
+ },
+ {
+  "slug": "02-ia-aplicada-ao-negocio",
+  "title": "IA Aplicada ao Negócio",
+  "order": 2,
+  "modules": [
+   {
+    "title": "Módulo 1 · Primeiros Passos",
+    "lessons": [
+     {
+      "id": "c2-modulo-1-pri-1-o-que-a-ia-muda-no-seu-n",
+      "title": "O que a IA muda no seu negócio",
+      "duration": "00:13:24",
+      "kind": "video",
+      "words": 150
+     },
+     {
+      "id": "c2-modulo-1-pri-2-escrevendo-bons-prompts",
+      "title": "Escrevendo bons prompts",
+      "duration": "00:15:41",
+      "kind": "video",
+      "words": 139
+     },
+     {
+      "id": "c2-modulo-1-pri-3-escolhendo-o-primeiro-pr",
+      "title": "Escolhendo o primeiro processo",
+      "duration": "00:17:58",
+      "kind": "video",
+      "words": 145
+     }
+    ]
+   },
+   {
+    "title": "Módulo 2 · Automação na Prática",
+    "lessons": [
+     {
+      "id": "c2-modulo-2-aut-1-organizando-seus-dados",
+      "title": "Organizando seus dados",
+      "duration": "00:20:15",
+      "kind": "video",
+      "words": 147
+     },
+     {
+      "id": "c2-modulo-2-aut-2-montando-seu-primeiro-ag",
+      "title": "Montando seu primeiro agente",
+      "duration": "00:04:32",
+      "kind": "video",
+      "words": 143
+     },
+     {
+      "id": "c2-modulo-2-aut-3-humano-no-circuito-revis",
+      "title": "Humano no circuito: revisão e controle",
+      "duration": "00:06:49",
+      "kind": "video",
+      "words": 143
+     },
+     {
+      "id": "c2-modulo-2-aut-4-transcricao-e-base-de-co",
+      "title": "Transcrição e base de conhecimento",
+      "duration": "00:09:06",
+      "kind": "video",
+      "words": 145
+     }
+    ]
+   },
+   {
+    "title": "Módulo 3 · Casos Práticos",
+    "lessons": [
+     {
+      "id": "c2-modulo-3-cas-1-atendimento-assistido-po",
+      "title": "Atendimento assistido por IA",
+      "duration": "00:11:23",
+      "kind": "video",
+      "words": 142
+     },
+     {
+      "id": "c2-modulo-3-cas-2-automatizando-relatorios",
+      "title": "Automatizando relatórios",
+      "duration": "00:13:40",
+      "kind": "video",
+      "words": 144
+     },
+     {
+      "id": "c2-modulo-3-cas-3-medindo-retorno-sobre-au",
+      "title": "Medindo retorno sobre automação",
+      "duration": "00:15:57",
+      "kind": "video",
+      "words": 140
+     }
+    ]
+   }
+  ],
+  "stats": {
+   "lessons": 10,
+   "transcribed": 10,
+   "words": 1438
+  }
+ },
+ {
+  "slug": "03-vendas-e-prospeccao",
+  "title": "Vendas e Prospecção",
+  "order": 3,
+  "modules": [
+   {
+    "title": "Módulo 1 · Mentalidade",
+    "lessons": [
+     {
+      "id": "c3-modulo-1-men-1-a-regua-da-venda",
+      "title": "A régua da venda",
+      "duration": "00:18:14",
+      "kind": "video",
+      "words": 147
+     },
+     {
+      "id": "c3-modulo-1-men-2-qualificacao-com-quem-fa",
+      "title": "Qualificação: com quem falar",
+      "duration": "00:20:31",
+      "kind": "video",
+      "words": 156
+     }
+    ]
+   },
+   {
+    "title": "Módulo 2 · Processo",
+    "lessons": [
+     {
+      "id": "c3-modulo-2-pro-1-prospeccao-com-consisten",
+      "title": "Prospecção com consistência",
+      "duration": "00:04:48",
+      "kind": "video",
+      "words": 156
+     },
+     {
+      "id": "c3-modulo-2-pro-2-abordagem-relevante",
+      "title": "Abordagem relevante",
+      "duration": "00:07:05",
+      "kind": "video",
+      "words": 143
+     },
+     {
+      "id": "c3-modulo-2-pro-3-lidando-com-objecoes",
+      "title": "Lidando com objeções",
+      "duration": "00:09:22",
+      "kind": "video",
+      "words": 154
+     }
+    ]
+   },
+   {
+    "title": "Módulo 3 · Fechamento",
+    "lessons": [
+     {
+      "id": "c3-modulo-3-fec-1-conduzindo-ao-sim",
+      "title": "Conduzindo ao sim",
+      "duration": "00:11:39",
+      "kind": "video",
+      "words": 152
+     },
+     {
+      "id": "c3-modulo-3-fec-2-follow-up-que-converte",
+      "title": "Follow-up que converte",
+      "duration": "00:13:56",
+      "kind": "video",
+      "words": 154
+     }
+    ]
+   }
+  ],
+  "stats": {
+   "lessons": 7,
+   "transcribed": 7,
+   "words": 1062
+  }
+ }
+]

@@ -1,0 +1,9 @@
+Nesta aula — "Humano no circuito: revisão e controle" — o objetivo é sair da teoria e entender como aplicar isso no seu dia a dia. Vamos direto ao ponto, com exemplos que você consegue reproduzir hoje mesmo.
+
+Um bom prompt é um bom briefing. Contexto, objetivo, formato de saída e exemplos claros mudam radicalmente a qualidade da resposta. Trate o modelo como um estagiário brilhante que precisa de instruções específicas.
+
+O segredo de um agente útil é o escopo bem definido. Uma tarefa clara, com entrada e saída previsíveis, entrega valor de verdade. Agentes que tentam fazer tudo acabam não fazendo nada bem.
+
+Transcrição automática abre um universo: aulas viram texto pesquisável, texto vira resumo, resumo vira material de estudo e base de conhecimento. Um único insumo alimenta vários formatos.
+
+Guarde esse conceito: ele vai voltar em praticamente todos os módulos seguintes.
